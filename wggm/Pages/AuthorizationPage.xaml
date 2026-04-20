@@ -1,0 +1,23 @@
+﻿<Page x:Class="wggm.Pages.AuthorizationPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:wggm.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Authorization">
+
+    <Grid Background="White">
+        <StackPanel Margin="250,0,250,0">
+            <Label Content="Авторизация" HorizontalAlignment="Center" FontSize="20" Height="58"/>
+            <Image Height="105" Source="/Images/icon.jpg" Stretch="Fill" Width="188"/>
+            <TextBlock Text="Логин" Width="180" Height="22" HorizontalAlignment="Center" Margin="0,20,0,0" />
+            <TextBox x:Name="txtLogin" TextWrapping="Wrap" Width="180" Height="22" HorizontalAlignment="Center"/>
+            <TextBlock Text="Пароль" Width="180" Height="22" HorizontalAlignment="Center" Margin="0,20,0,0" />
+            <PasswordBox x:Name="txtPassword" Width="180" Height="22" HorizontalAlignment="Center"/>
+            <Button Width="180" Height="22" Margin="0,20,0,0" Content="Войти" Background="#6A5ACD" BorderBrush="#4B0082" BorderThickness="2" Click="AuthorizationButton_Click"/>
+            <Button Width="180" Height="22" Margin="0,20,0,0" Content="Войти как гость" Background="#6A5ACD" BorderBrush="#4B0082" BorderThickness="2" Click="GuestButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>
